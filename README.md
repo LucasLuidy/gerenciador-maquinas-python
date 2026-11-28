@@ -6,7 +6,7 @@ Programa de console em **Python** para cadastrar máquinas, consultar os dados p
 
 Este projeto foi desenvolvido em **2023** para a disciplina de **Algoritmos e Estruturas de Dados I**, no **IFNMG Campus Salinas**. A atividade propunha um sistema de cadastro e consulta de máquinas, com cálculo do valor de aluguel, para praticar funções, listas e dicionários em Python.
 
-A atividade pedia versões em C e Python de um programa para trabalhar com dados de máquinas e calcular contratos de aluguel. Na versão em Python, cada máquina deveria ser representada por um dicionário, e o conjunto de máquinas, por uma lista. As funções recebem esses dados como parâmetros para realizar as operações.
+A atividade pedia versões em C e Python de um programa para trabalhar com dados de máquinas e calcular contratos de aluguel. Na versão em Python, cada máquina deveria ser representada por um dicionário, e o conjunto de máquinas, por uma lista. As funções recebem esses dados como parâmetros para realizar as operações. [Ver a versão em C](https://github.com/LucasLuidy/gerenciador-maquinas-c)
 
 ### O que dá para fazer
 
